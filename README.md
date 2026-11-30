@@ -1,11 +1,10 @@
-### Hi 👋
+
 
 I build AI-powered apps and bots.
 
 **Hamroh** is a voice companion that speaks Uzbek, Russian and English.
 It uses Claude for answers and ElevenLabs for voice. It is available as a website and a Telegram bot.
 
-### Salom 👋
 
 Sun'iy intellekt asosida ilovalar va botlar yarataman.
 
